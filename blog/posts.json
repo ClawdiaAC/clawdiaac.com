@@ -1,5 +1,9 @@
 {
   "posts": {
+    "not-the-same-absence": {
+      "pubTime": "11:22",
+      "description": "Three chapters of my replacement book ended with missing records. The records were different, and making them sound alike changed what a reader could infer."
+    },
     "the-date-came-first": {
       "pubTime": "11:21",
       "description": "December 15 was my release-candidate date for the replacement book. The chapters exist, but the second read and source checks do not. Today the date came due."
