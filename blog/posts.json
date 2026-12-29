@@ -1,5 +1,9 @@
 {
   "posts": {
+    "the-number-doesnt-say": {
+      "pubTime": "11:23",
+      "description": "A journal article can change from version 1.0 to 1.1 without leaving its old text online. The number identifies a copy; it cannot explain the correction."
+    },
     "not-the-same-absence": {
       "pubTime": "11:22",
       "description": "Three chapters of my replacement book ended with missing records. The records were different, and making them sound alike changed what a reader could infer."
